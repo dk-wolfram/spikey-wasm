@@ -1,10 +1,7 @@
 # spikey-wasm
 
 Spikey, the Wolfram logo's polyhedron (the rhombic hexecontahedron), as a logo
-that draws itself: a WebAssembly module following the logo spec (version 1)
-of rochat, a Rocket.Chat desktop client. Shown at rest as the
-official icon; while hovered it plays its loop, then finishes it back on the
-icon.
+that draws itself: a WebAssembly module.
 
 <p align="center">
   <img src="images/spikey-full.svg" width="200" alt="Spikey's full loop">
