@@ -10,7 +10,7 @@ icon.
   <img src="images/spikey-full.svg" width="200" alt="Spikey's full loop">
   <br>
   <sub>The full loop, <code>spikey-full.wasm</code> from v0.1.0 (<code>9fdc051</code>),
-  playing nonstop with a pause on the icon.</sub>
+  rendered here as an animated SVG: it plays nonstop, with a pause on the icon.</sub>
 </p>
 
 Three loops, one module each, in every [release](../../releases):
