@@ -1,0 +1,28 @@
+# Spikey, the Wolfram logo's polyhedron, as a rochat logo: a WebAssembly
+# module that draws itself (rochat's logo spec, version 1). No dependencies.
+#
+#     cargo build --release                     # the pulse (5 s)
+#     cargo build --release --features spin     # the spin (9 s)
+#     cargo build --release --features full     # the full loop (12 s)
+#
+# The target and the 64 KiB stack are in .cargo/config.toml.
+[package]
+name = "spikey-wasm"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[features]
+# Which loop the logo plays; the pulse if neither.
+spin = []
+full = []
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

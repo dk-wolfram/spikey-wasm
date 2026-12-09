@@ -1,0 +1,7 @@
+# A rochat logo (docs/logo-spec.md in rochat): WebAssembly, with a 64 KiB
+# stack, since the spec allows 512 KiB of memory and Rust's default is 1 MiB.
+[build]
+target = "wasm32-unknown-unknown"
+
+[target.wasm32-unknown-unknown]
+rustflags = ["-C", "link-arg=-zstack-size=65536"]
