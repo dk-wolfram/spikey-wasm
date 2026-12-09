@@ -6,12 +6,12 @@ of rochat, a Rocket.Chat desktop client. Shown at rest as the
 official icon; while hovered it plays its loop, then finishes it back on the
 icon.
 
-| Pulse | Spin | Full |
-|:---:|:---:|:---:|
-| <img src="images/spikey-pulse.svg" width="160" alt="The pulse"> | <img src="images/spikey-spin.svg" width="160" alt="The spin"> | <img src="images/spikey-full.svg" width="160" alt="The full loop"> |
-
-<sub>Rendered from the v0.1.0 modules, built from `9fdc051`. Here they play
-nonstop, with a pause on the icon; as logos they play while hovered.</sub>
+<p align="center">
+  <img src="images/spikey-full.svg" width="200" alt="Spikey's full loop">
+  <br>
+  <sub>The full loop, <code>spikey-full.wasm</code> from v0.1.0 (<code>9fdc051</code>),
+  playing nonstop with a pause on the icon.</sub>
+</p>
 
 Three loops, one module each, in every [release](../../releases):
 
